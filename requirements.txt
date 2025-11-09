@@ -36,3 +36,8 @@ sentence_transformers
 feedparser
 protobuf==3.20.2
 wandb
+readability
+pdfminer.six
+playwright
+pymupdf4llm
+pymupdf4
